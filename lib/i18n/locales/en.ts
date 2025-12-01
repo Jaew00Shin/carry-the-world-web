@@ -38,16 +38,60 @@ export const en: Translation = {
         bio: "An all-rounder who wants to experience and control everything End-to-End!",
         career: [
           {
-            period: "2024 - Present",
+            period: "2025 - Present",
             company: "Carry the World",
-            position: "Founder & CEO",
-            description: "Developing innovative technology solutions and overseeing business operations",
+            position: "CEO",
           },
           {
-            period: "2020 - 2024",
-            company: "Previous Company",
-            position: "Technical Lead",
-            description: "Full-stack development and team leadership",
+            period: "2024 - Present",
+            company: "Warm Heart Stranger",
+            position: "Co-founder",
+          },
+          {
+            period: "2023 - 2024",
+            company: "Cartlabs Inc.",
+            position: "Mobile Development Lead & Full-stack Developer, Early Startup Member",
+          },
+          {
+            period: "2023",
+            company: "Seoul National University Student Venture Network SNUSV",
+            position: "33rd Executive Member",
+          },
+          {
+            period: "2023",
+            company: "Seoul National University Student Venture Network SNUSV",
+            position: "33rd DemoDay Excellence Award",
+          },
+          {
+            period: "2023",
+            company: "Seoul National University Student Venture Network SNUSV",
+            position: "32nd DemoDay Excellence Award",
+          },
+          {
+            period: "2022",
+            company: "SW Maestro",
+            position: "13th Cohort Trainee",
+          },
+          {
+            period: "2021",
+            company: "Korea Institute of Science and Technology (KIST)",
+            position: "Intelligent Robotics Research Center Intern",
+          },
+          {
+            period: "2021",
+            position: "International Collegiate Autonomous Driving Competition Gold Award",
+          },
+          {
+            period: "2020",
+            position: "International Creative Design Competition Award",
+          },
+          {
+            period: "2020",
+            position: "Seoul National University College of Engineering Creative Design Festival Encouragement Award",
+          },
+          {
+            period: "2018 - 2023",
+            company: "Seoul National University, Mechanical Engineering / Electrical and Computer Engineering",
           },
         ],
       },

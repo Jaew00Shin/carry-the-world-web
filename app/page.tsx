@@ -133,8 +133,8 @@ export default function LandingPage() {
                             className="border-l-2 border-primary pl-4 py-2 text-left"
                           >
                             <p className="text-xs text-muted-foreground mb-1">{item.period}</p>
-                            <p className="font-semibold text-sm mb-1">{item.position}</p>
-                            <p className="text-sm text-muted-foreground mb-1">{item.company}</p>
+                            <p className="font-semibold text-sm mb-1">{item.company}</p>
+                            <p className="text-sm text-muted-foreground mb-1">{item.position}</p>
                             <p className="text-xs text-muted-foreground">{item.description}</p>
                           </div>
                         ))}
