@@ -49,28 +49,33 @@ export const en: Translation = {
           },
           {
             period: "2023 - 2024",
-            position: "Cartlabs Inc.",
-            description: "Mobile Development Lead & Full-stack Developer, Early Startup Member",
+            company: "Cartlabs Inc.",
+            position: "Mobile Development Lead & Full-stack Developer, Early Startup Member",
           },
           {
             period: "2023",
-            position: "Seoul National University Student Startup Network SNUSV 33rd Executive Member",
+            company: "Seoul National University Student Venture Network SNUSV",
+            position: "33rd Executive Member",
           },
           {
             period: "2023",
-            position: "SNU SNUSV 33rd DemoDay Excellence Award",
+            company: "Seoul National University Student Venture Network SNUSV",
+            position: "33rd DemoDay Excellence Award",
           },
           {
             period: "2023",
-            position: "SNU SNUSV 32nd DemoDay Excellence Award",
+            company: "Seoul National University Student Venture Network SNUSV",
+            position: "32nd DemoDay Excellence Award",
           },
           {
             period: "2022",
-            position: "SW Maestro 13th",
+            company: "SW Maestro",
+            position: "13th Cohort Trainee",
           },
           {
             period: "2021",
-            position: "KIST (Korea Institute of Science and Technology) Intelligent Robotics Research Center Intern",
+            company: "Korea Institute of Science and Technology (KIST)",
+            position: "Intelligent Robotics Research Center Intern",
           },
           {
             period: "2021",
@@ -82,11 +87,11 @@ export const en: Translation = {
           },
           {
             period: "2020",
-            position: "SNU College of Engineering Creative Design Festival Encouragement Award",
+            position: "Seoul National University College of Engineering Creative Design Festival Encouragement Award",
           },
           {
             period: "2018 - 2023",
-            position: "Seoul National University, Department of Mechanical Engineering / Electrical and Computer Engineering",
+            company: "Seoul National University, Mechanical Engineering / Electrical and Computer Engineering",
           },
         ],
       },

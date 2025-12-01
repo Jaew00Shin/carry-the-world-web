@@ -47,28 +47,33 @@ export const ko = {
                     },
                     {
                         period: "2023 ~ 2024",
-                        position: "(주)카트랩스",
-                        description: "모바일 개발리드 및 풀스택 개발자, 스타트업 초기 멤버"
+                        company: "(주)카트랩스",
+                        position: "모바일 개발리드 및 풀스택 개발자, 스타트업 초기 멤버"
                     },
                     {
                         period: "2023",
-                        position: "서울대학교 학생창업네트워크 SNUSV 33기 운영진"
+                        company: '서울대학교 학생창업네트워크 SNUSV',
+                        position: "33기 운영진"
                     },
                     {
                         period: "2023",
-                        position: "서울대학교 학생창업네트워크 SNUSV 33기 DemoDay 우수상",
+                        company: '서울대학교 학생창업네트워크 SNUSV',
+                        position: "33기 DemoDay 우수상",
                     },
                     {
                         period: "2023",
-                        position: "서울대학교 학생창업네트워크 SNUSV 32기 DemoDay 우수상",
+                        company: '서울대학교 학생창업네트워크 SNUSV',
+                        position: "32기 DemoDay 우수상",
                     },
                     {
                         period: "2022",
-                        position: "SW마에스트로 13기"
+                        company: "SW마에스트로",
+                        position: "13기 연수생"
                     },
                     {
                         period: "2021",
-                        position: "한국과학기술연구원 KIST 지능로봇연구단 인턴",
+                        company: "한국과학기술연구원 KIST",
+                        position: "지능로봇연구단 인턴"
                     },
                     {
                         period: "2021",
@@ -84,7 +89,7 @@ export const ko = {
                     },
                     {
                         period: "2018 ~ 2023",
-                        position: "서울대학교 기계공학부/전기정보공학부",
+                        company: "서울대학교 기계공학부/전기정보공학부",
                     },
                 ],
             },
